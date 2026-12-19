@@ -4,13 +4,13 @@
     <title>JASH Hub</title>
     <link>https://mathewmagno-pixel.github.io/jash/appcast.xml</link>
     <item>
-      <title>JASH Hub 1.0.2</title>
-      <pubDate>Fri, 18 Dec 2026 15:18:27 +0000</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <title>JASH Hub 1.0.3</title>
+      <pubDate>Sat, 19 Dec 2026 02:42:16 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>What's new in JASH Hub 1.0.2</h3><ul><li>JASH Hub now updates itself. You&#x27;ll be offered new versions automatically; you can also choose Check for Updates… in the menu bar.</li><li>Smarter Ask JASH that understands everyday wording, and never controls locks, doors or garage doors.</li><li>The full Wi-Fi device scan is part of JASH Plus; your security score and alerts stay free.</li></ul>]]></description>
-      <enclosure url="https://github.com/mathewmagno-pixel/jash/releases/download/v1.0.2/JASH-1.0.2.dmg" length="34813054" type="application/octet-stream" sparkle:edSignature="kHSM8M7Gjjld04J9HXHMUjdekrvo1k9ZFwdABh8FAUlql0hvTyhTm1IyxKFowaR4kxP0PK6/QWXPjLBiYo1RAw=="/>
+      <description><![CDATA[<h3>What's new in JASH Hub 1.0.3</h3><ul><li>Sign in to LG appliances right in JASH, no Home Assistant needed</li><li>Add Matter devices with their pairing code, no other smart-home app needed</li><li>JASH now opens in its own Mac window instead of your web browser</li></ul>]]></description>
+      <enclosure url="https://github.com/mathewmagno-pixel/jash/releases/download/v1.0.3/JASH-1.0.3.dmg" length="153574463" type="application/octet-stream" sparkle:edSignature="DxKFxKnBmgEP2fmhSIlSaqDuUGrE6TBNoWiStFiRC+iwGQwJN8FAxv9zvMFu2Zp/E8FlQOYmHfSbT55/8N+6AA=="/>
     </item>
   </channel>
 </rss>
